@@ -1,0 +1,103 @@
+[project]
+name = "zoetale-be"
+version = "0.1.0"
+description = "Zoetale backend: topic to narrated short video, with human approval gates."
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "alembic>=1.20.0",
+    "asyncpg>=0.31.0",
+    "fastapi>=0.141.1",
+    # Pinned exactly: Gemini error classification (app/providers/gemini_client.py) relies on
+    # SDK internals (error `status_code` attributes, retry option handling). Re-run the
+    # provider tests before bumping.
+    "google-genai==2.25.0",
+    "pydantic>=2.13.5",
+    "pydantic-settings>=2.15.0",
+    "sqlalchemy[asyncio]>=2.1.1",
+    "uvicorn[standard]>=0.54.0",
+    "python-multipart>=0.0.32",
+    "authlib>=1.6",
+    "itsdangerous>=2.2",
+    # Imported directly by app/providers/gemini_client.py (transport errors, test client).
+    "httpx>=0.28.1",
+    # Authlib's HTTP client; its httpx fallback is deprecated (Authlib changelog, issue 904).
+    "httpx2>=2.13.1",
+    # AES-256-GCM envelope encryption of users' API keys (app/security/envelope.py).
+    "cryptography>=45",
+    # M33: the voice consistency check's pitch measure (app/media/pitch.py).
+    "numpy==2.5.4",
+]
+
+[dependency-groups]
+dev = [
+    "mypy>=2.3.1",
+    "pytest>=9.1.1",
+    "pytest-asyncio>=1.4.0",
+    "ruff>=0.16.9",
+]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = [
+    "E",   # pycodestyle errors
+    "W",   # pycodestyle warnings
+    "F",   # pyflakes
+    "I",   # isort
+    "B",   # flake8-bugbear
+    "UP",  # pyupgrade
+    "N",   # pep8-naming
+    "SIM", # flake8-simplify
+    "ASYNC", # flake8-async
+    "S",   # flake8-bandit
+    "RUF", # ruff-specific
+]
+# Dotless ı is a real letter in Azerbaijani and Turkish text (narration templates).
+allowed-confusables = ["ı"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["app"]
+# The local alembic/ migrations folder must not be mistaken for the installed package.
+known-third-party = ["alembic"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S101"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+# Implicit namespace packages (PEP 420): no __init__.py files; module names are resolved
+# from backend/ (app.*, tests.*, scripts.*).
+namespace_packages = true
+explicit_package_bases = true
+mypy_path = "$MYPY_CONFIG_FILE_DIR"
+plugins = ["pydantic.mypy"]
+
+# Authlib ships no type information; only `providers/google_oidc.py` imports it.
+[[tool.mypy.overrides]]
+module = ["authlib.*"]
+ignore_missing_imports = true
+
+[tool.pydantic-mypy]
+init_forbid_extra = true
+init_typed = true
+warn_required_dynamic_aliases = true
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+# One loop for the whole run: the shared asyncpg engine must stay on the loop that created it.
+asyncio_default_fixture_loop_scope = "session"
+asyncio_default_test_loop_scope = "session"
+testpaths = ["tests"]
+# A test running this long dumps every thread's stack to stderr, so a hang shows where it is
+# (the run itself continues; the whole suite takes about a minute).
+faulthandler_timeout = 120
+# importlib mode: no __init__.py needed and same-named test files in different folders
+# do not collide; pythonpath makes app.* and tests.* importable from backend/.
+addopts = ["--import-mode=importlib"]
+pythonpath = ["."]

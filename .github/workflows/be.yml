@@ -1,0 +1,61 @@
+name: Backend checks
+
+# CLAUDE.md §15's backend chain: lint, format, types, tests, and models = migrations.
+on:
+  pull_request:
+    paths: ["be/**", ".github/workflows/be.yml"]
+  push:
+    branches: [main]
+    paths: ["be/**", ".github/workflows/be.yml"]
+
+concurrency:
+  group: checks-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    defaults:
+      run:
+        working-directory: be
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_USER: app
+          POSTGRES_PASSWORD: app
+          POSTGRES_DB: ai_video_studio
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U app"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      DATABASE_URL: postgresql+asyncpg://app:app@localhost:5432/ai_video_studio
+      TEST_DATABASE_URL: postgresql+asyncpg://app:app@localhost:5432/ai_video_studio_test
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: ffmpeg and fonts (renders, captions)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends ffmpeg fonts-dejavu-core
+
+      - name: Test database
+        run: PGPASSWORD=app psql -h localhost -U app -d ai_video_studio -c "CREATE DATABASE ai_video_studio_test"
+
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.12.19"
+
+      - run: uv sync --frozen
+      - run: uv run ruff check .
+      - run: uv run ruff format --check .
+      - run: uv run mypy app tests
+      - run: uv run pytest -q
+      - name: Models = migrations
+        run: DATABASE_URL="$TEST_DATABASE_URL" uv run alembic check

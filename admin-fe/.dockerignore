@@ -1,0 +1,14 @@
+# M48: only what the image build needs (Dockerfile). Never secrets or local builds.
+.git
+.github
+.env
+.env.*
+!.env.example
+node_modules
+.next
+out
+coverage
+.impeccable
+tsconfig.tsbuildinfo
+.DS_Store
+npm-debug.log*

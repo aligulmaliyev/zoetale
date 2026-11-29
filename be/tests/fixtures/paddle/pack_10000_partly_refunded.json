@@ -1,0 +1,322 @@
+{
+  "recorded": "Paddle sandbox, 2026-11-25 (M52 B4)",
+  "flow": "pack_10000_partly_refunded",
+  "events": [
+    {
+      "data": {
+        "address_id": "add_01d1ggtb36vthv27r8at0qc9ze",
+        "billed_at": "2026-11-25T10:50:07.24193Z",
+        "billing_details": null,
+        "billing_period": null,
+        "business_id": null,
+        "checkout": {
+          "url": "https://example.com/app/billing?_ptxn=txn_016063dggfsf7k154f49pw3c7r"
+        },
+        "collection_mode": "automatic",
+        "created_at": "2026-11-25T10:50:02.837049Z",
+        "currency_code": "USD",
+        "custom_data": {
+          "checkout_session_id": "{{checkout_session_id}}",
+          "user_id": "{{user_id}}"
+        },
+        "customer_id": "ctm_01z2rm26czb7425gdh32p1a9yx",
+        "details": {
+          "adjusted_payout_totals": {
+            "chargeback_fee": {
+              "amount": "0",
+              "original": null
+            },
+            "currency_code": "USD",
+            "earnings": "9355",
+            "exchange_rate": "1",
+            "fee": "545",
+            "retained_fee": "0",
+            "subtotal": "9900",
+            "tax": "0",
+            "total": "9900"
+          },
+          "adjusted_totals": {
+            "currency_code": "USD",
+            "earnings": "9355",
+            "fee": "545",
+            "grand_total": "9900",
+            "grand_total_tax": "0",
+            "retained_fee": "0",
+            "subtotal": "9900",
+            "tax": "0",
+            "total": "9900"
+          },
+          "line_items": [
+            {
+              "id": "txnitm_01m8957brm9bnwaa80q6n5v2k2",
+              "price_id": "pri_01q6m4mf3q88y6v4qk1x88emdw",
+              "product": {
+                "created_at": "2026-11-25T10:23:00.308Z",
+                "custom_data": {
+                  "zoetale_code": "credits-10000",
+                  "zoetale_id": "1df9c92c-b1cd-4f38-9cde-69aa53e3c64b",
+                  "zoetale_kind": "pack"
+                },
+                "description": null,
+                "id": "pro_018wa3nzebta8dhq2ggv8qy3d0",
+                "image_url": null,
+                "name": "Zoetale 10,000 credits",
+                "status": "active",
+                "tax_category": "saas",
+                "type": "standard",
+                "updated_at": "2026-11-25T10:23:00.308Z"
+              },
+              "quantity": 1,
+              "tax_rate": "0",
+              "totals": {
+                "discount": "0",
+                "subtotal": "9900",
+                "tax": "0",
+                "total": "9900"
+              },
+              "unit_totals": {
+                "discount": "0",
+                "subtotal": "9900",
+                "tax": "0",
+                "total": "9900"
+              }
+            }
+          ],
+          "payout_totals": {
+            "balance": "0",
+            "credit": "0",
+            "credit_to_balance": "0",
+            "currency_code": "USD",
+            "discount": "0",
+            "earnings": "9355",
+            "exchange_rate": "1",
+            "fee": "545",
+            "fee_rate": "0.05",
+            "grand_total": "9900",
+            "grand_total_tax": "0",
+            "subtotal": "9900",
+            "tax": "0",
+            "total": "9900"
+          },
+          "tax_rates_used": [
+            {
+              "tax_rate": "0",
+              "totals": {
+                "discount": "0",
+                "subtotal": "9900",
+                "tax": "0",
+                "total": "9900"
+              }
+            }
+          ],
+          "totals": {
+            "balance": "0",
+            "credit": "0",
+            "credit_to_balance": "0",
+            "currency_code": "USD",
+            "discount": "0",
+            "earnings": "9355",
+            "fee": "545",
+            "grand_total": "9900",
+            "grand_total_tax": "0",
+            "subtotal": "9900",
+            "tax": "0",
+            "total": "9900"
+          }
+        },
+        "discount_id": null,
+        "id": "txn_016063dggfsf7k154f49pw3c7r",
+        "invoice_id": "inv_0138zcmmppkq6dyzszpyjh2gbf",
+        "invoice_number": "155046-10004",
+        "items": [
+          {
+            "price": {
+              "billing_cycle": null,
+              "created_at": "2026-11-25T10:23:00.592Z",
+              "custom_data": {
+                "zoetale_code": "credits-10000",
+                "zoetale_id": "1df9c92c-b1cd-4f38-9cde-69aa53e3c64b",
+                "zoetale_kind": "pack"
+              },
+              "description": "Zoetale pack credits-10000 one-time (1df9c92c-b1cd-4f38-9cde-69aa53e3c64b)",
+              "id": "pri_01q6m4mf3q88y6v4qk1x88emdw",
+              "name": "One-time purchase",
+              "product_id": "pro_018wa3nzebta8dhq2ggv8qy3d0",
+              "quantity": {
+                "maximum": 1,
+                "minimum": 1
+              },
+              "status": "active",
+              "tax_mode": "location",
+              "trial_period": null,
+              "type": "standard",
+              "unit_price": {
+                "amount": "9900",
+                "currency_code": "USD"
+              },
+              "unit_price_overrides": [],
+              "updated_at": "2026-11-25T10:23:00.592Z"
+            },
+            "proration": null,
+            "quantity": 1
+          }
+        ],
+        "origin": "web",
+        "payments": [
+          {
+            "amount": "9900",
+            "captured_at": "2026-11-25T10:50:07.035976Z",
+            "created_at": "2026-11-25T10:50:05.576122Z",
+            "error_code": null,
+            "method_details": {
+              "card": {
+                "cardholder_name": "Test Buyer",
+                "expiry_month": 12,
+                "expiry_year": 2030,
+                "last4": "4242",
+                "type": "visa"
+              },
+              "paypal": null,
+              "south_korea_local_card": null,
+              "type": "card"
+            },
+            "payment_attempt_id": "38973e9e-4ebe-46eb-9be4-bde50cced976",
+            "payment_method_id": "paymtd_01m8957ddqe5g0xtn4q1338k5q",
+            "status": "captured",
+            "stored_payment_method_id": "6bcb5a7f-0c3a-488a-9348-7e23fbe9d1ff"
+          }
+        ],
+        "receipt_data": null,
+        "revised_at": null,
+        "status": "completed",
+        "subscription_id": null,
+        "updated_at": "2026-11-25T10:50:08.492478587Z"
+      },
+      "event_id": "evt_019n6ap60h7hzrawfn2a2c73j2",
+      "event_type": "transaction.completed",
+      "occurred_at": "2026-11-25T10:50:08.499100+00:00"
+    },
+    {
+      "data": {
+        "action": "refund",
+        "created_at": "2026-11-25T11:02:22.370171Z",
+        "credit_applied_to_balance": null,
+        "currency_code": "USD",
+        "customer_id": "ctm_01z2rm26czb7425gdh32p1a9yx",
+        "id": "adj_012ywa808mc5hc0gq00av13qb0",
+        "items": [
+          {
+            "amount": "4950",
+            "id": "adjitm_01m895xwwqwf7r1q10d01nqm6y",
+            "item_id": "txnitm_01m8957brm9bnwaa80q6n5v2k2",
+            "proration": null,
+            "totals": {
+              "subtotal": "4950",
+              "tax": "0",
+              "total": "4950"
+            },
+            "type": "partial"
+          }
+        ],
+        "payout_totals": {
+          "currency_code": "USD",
+          "earnings": "4677",
+          "fee": "273",
+          "retained_fee": "0",
+          "subtotal": "4950",
+          "tax": "0",
+          "total": "4950"
+        },
+        "reason": "Refunded by Zoetale support",
+        "status": "pending_approval",
+        "subscription_id": null,
+        "tax_rates_used": [
+          {
+            "tax_rate": "0",
+            "totals": {
+              "subtotal": "4950",
+              "tax": "0",
+              "total": "4950"
+            }
+          }
+        ],
+        "totals": {
+          "currency_code": "USD",
+          "earnings": "4677",
+          "fee": "273",
+          "retained_fee": "0",
+          "subtotal": "4950",
+          "tax": "0",
+          "total": "4950"
+        },
+        "transaction_id": "txn_016063dggfsf7k154f49pw3c7r",
+        "type": "partial",
+        "updated_at": "2026-11-25T11:02:22.370171Z"
+      },
+      "event_id": "evt_01pbdgwekm7qrsq0qfgdkpdnbh",
+      "event_type": "adjustment.created",
+      "occurred_at": "2026-11-25T11:02:22.373885+00:00"
+    },
+    {
+      "data": {
+        "action": "refund",
+        "created_at": "2026-11-25T11:02:22.370171Z",
+        "credit_applied_to_balance": null,
+        "currency_code": "USD",
+        "customer_id": "ctm_01z2rm26czb7425gdh32p1a9yx",
+        "id": "adj_012ywa808mc5hc0gq00av13qb0",
+        "items": [
+          {
+            "amount": "4950",
+            "id": "adjitm_01m895xwwqwf7r1q10d01nqm6y",
+            "item_id": "txnitm_01m8957brm9bnwaa80q6n5v2k2",
+            "proration": null,
+            "totals": {
+              "subtotal": "4950",
+              "tax": "0",
+              "total": "4950"
+            },
+            "type": "partial"
+          }
+        ],
+        "payout_totals": {
+          "currency_code": "USD",
+          "earnings": "4677",
+          "fee": "273",
+          "retained_fee": "273",
+          "subtotal": "4950",
+          "tax": "0",
+          "total": "4950"
+        },
+        "reason": "Refunded by Zoetale support",
+        "status": "approved",
+        "subscription_id": null,
+        "tax_rates_used": [
+          {
+            "tax_rate": "0",
+            "totals": {
+              "subtotal": "4950",
+              "tax": "0",
+              "total": "4950"
+            }
+          }
+        ],
+        "totals": {
+          "currency_code": "USD",
+          "earnings": "4677",
+          "fee": "273",
+          "retained_fee": "273",
+          "subtotal": "4950",
+          "tax": "0",
+          "total": "4950"
+        },
+        "transaction_id": "txn_016063dggfsf7k154f49pw3c7r",
+        "type": "partial",
+        "updated_at": "2026-11-25T11:10:03.716047Z"
+      },
+      "event_id": "evt_01qmd5nbkfc0xkw7av7cbjzmpm",
+      "event_type": "adjustment.updated",
+      "occurred_at": "2026-11-25T11:10:03.726925+00:00"
+    }
+  ]
+}

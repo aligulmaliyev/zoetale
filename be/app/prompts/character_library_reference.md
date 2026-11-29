@@ -1,0 +1,1 @@
+The character reference images are this character's design sheet from another production. Draw the same character: keep its silhouette, proportions, colours, clothes, and distinctive features, so it is clearly the same one, but draw it in the style below.

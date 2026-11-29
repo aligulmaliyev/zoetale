@@ -1,0 +1,33 @@
+name: admin-fe checks
+
+# Lint (eslint + prettier), types, and tests.
+on:
+  pull_request:
+    paths: ["admin-fe/**", ".github/workflows/admin-fe.yml"]
+  push:
+    branches: [main]
+    paths: ["admin-fe/**", ".github/workflows/admin-fe.yml"]
+
+concurrency:
+  group: checks-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    defaults:
+      run:
+        working-directory: admin-fe
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: pnpm (the packageManager version)
+        run: corepack enable
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm lint
+      - run: pnpm typecheck
+      - run: pnpm test

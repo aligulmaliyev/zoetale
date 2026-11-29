@@ -1,0 +1,22 @@
+# Secrets
+.env
+.env.local
+
+# Runtime media and data
+/storage/
+# Local database dumps
+backups/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/

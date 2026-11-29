@@ -1,0 +1,531 @@
+@import "tailwindcss";
+
+/*
+ * Zoetale: the studio at night. A near-black ground with warm off-white text, surfaces in a
+ * few close steps (rail and bars, panels, cards, controls), one brand colour, spotlight (the
+ * warm orange of a stage light) for the main action of a view, links, and focus, and reel (a
+ * teal) for anything moving: playback, progress, rendering, generating. Status colours keep one
+ * meaning everywhere: approved = green, needs review = amber, failed = red, stale = violet,
+ * generating = reel, draft = neutral. One gradient, `--brand-gradient`, only for the mark's lit
+ * half, the gradient icon tile, and at most one hero accent on the landing: never on text,
+ * buttons, or other UI. Every colour is one token with its daylight
+ * and dark value side by side (`light-dark`); the values come from plans/brand/tokens.json and
+ * the unnamed steps are derived on the same axis, every text pair at least 4.5:1 in both
+ * themes. The theme is chosen by `color-scheme` on <html>: dark by default, light, or the
+ * system's (the `theme` cookie).
+ */
+:root {
+  color-scheme: dark;
+
+  --surface-background: light-dark(#f6f5f2, #0e0f12);
+  --surface-bar: light-dark(#f1efeb, #0a0b0d);
+  --surface-panel: light-dark(#faf9f7, #121418);
+  --surface: light-dark(#ffffff, #16181d);
+  --surface-subtle: light-dark(#f3f1ed, #1a1d23);
+  --surface-raised: light-dark(#eceae5, #1f2229);
+  --surface-pressed: light-dark(#e2dfd8, #272a32);
+  --surface-inset: light-dark(#f1efeb, #0a0b0d);
+  --text-primary: light-dark(#17181c, #edebe6);
+  --text-secondary: light-dark(#555963, #a3a6ae);
+  --text-tertiary: light-dark(#5c606a, #969aa2);
+  --text-faint: light-dark(#62666f, #8c9099);
+  --border-divider: light-dark(#e5e2dc, #23262c);
+  --border-default: light-dark(#dcd9d2, #2a2d34);
+  --border-strong: light-dark(#c8c4bb, #383c45);
+  --brand-primary: light-dark(#c2410c, #ff6b3d);
+  --brand-primary-hover: light-dark(#9a3412, #ff8a63);
+  --brand-primary-foreground: light-dark(#ffffff, #1a0b05);
+  --brand-soft: light-dark(#ffe6dc, #3a1a10);
+  --brand-ink: light-dark(#9a3412, #ffb89e);
+  /* Rose -> spotlight -> amber, bottom left to top right; the same in both themes. */
+  --brand-gradient: linear-gradient(to top right, #ff3d6e, #ff6b3d 55%, #ffb547);
+  --accent: light-dark(#a35f00, #f5a623);
+  --accent-strong: light-dark(#7f4a00, #ffc15e);
+  --accent-surface: light-dark(#fff1d9, #2a2110);
+  --accent-foreground: light-dark(#5c3500, #ffd58a);
+  --accent-contrast-foreground: light-dark(#ffffff, #1c1203);
+  --info: light-dark(#0f766e, #2bb5a6);
+  --info-strong: light-dark(#0b5a54, #8ee0d6);
+  --info-surface: light-dark(#dcf2ef, #0f2422);
+  --success: light-dark(#14804f, #3ecf8e);
+  --success-strong: light-dark(#0f6b41, #9debc4);
+  --success-surface: light-dark(#ddf5e9, #0f1f18);
+  --danger: light-dark(#c62f2f, #ff5d5d);
+  --danger-strong: light-dark(#a12424, #ffb3b3);
+  --danger-surface: light-dark(#fde4e4, #2a1214);
+  --danger-foreground: light-dark(#ffffff, #2a0707);
+  --stale: light-dark(#6d4fd8, #a78bfa);
+  --stale-strong: light-dark(#5338b0, #d4c6ff);
+  --stale-surface: light-dark(#eee9ff, #1c1630);
+  --media-surface: #000000;
+  --media-foreground: #ffffff;
+  --overlay-surface: light-dark(#17181c, #000000);
+  --focus: light-dark(#c2410c, #ff6b3d);
+  --elevation-1: 0 1px 2px light-dark(rgb(23 24 28 / 0.06), rgb(0 0 0 / 0.4));
+  --elevation-2: 0 8px 24px light-dark(rgb(23 24 28 / 0.1), rgb(0 0 0 / 0.45));
+  --elevation-3: 0 24px 64px light-dark(rgb(23 24 28 / 0.18), rgb(0 0 0 / 0.65));
+
+  /* Density (the `density` cookie): compact by default, on a 4 px grid. Controls 28 px, rows
+     36 px, body text 13 px, secondary 12 px, never below 11 px. */
+  --control-height-sm: 24px;
+  --control-height: 28px;
+  --control-height-lg: 32px;
+  --row-height: 36px;
+  --row-height-lg: 52px;
+  --font-size-2xs: 11px;
+  --font-size-xs: 12px;
+  --font-size-sm: 13px;
+  --font-size-base: 14px;
+  --font-size-lg: 16px;
+  --font-size-xl: 18px;
+  --font-size-2xl: 21px;
+  --font-size-3xl: 26px;
+  --font-size-4xl: 32px;
+}
+
+/* Comfortable: the same layout with taller controls and rows and one step larger text. */
+:root[data-density="comfortable"] {
+  --control-height-sm: 28px;
+  --control-height: 32px;
+  --control-height-lg: 40px;
+  --row-height: 44px;
+  --row-height-lg: 60px;
+  --font-size-2xs: 12px;
+  --font-size-xs: 13px;
+  --font-size-sm: 14px;
+  --font-size-base: 16px;
+  --font-size-lg: 18px;
+  --font-size-xl: 20px;
+  --font-size-2xl: 24px;
+  --font-size-3xl: 30px;
+  --font-size-4xl: 36px;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+}
+
+:root[data-theme="system"] {
+  color-scheme: light dark;
+}
+
+@theme inline {
+  --color-background: var(--surface-background);
+  --color-foreground: var(--text-primary);
+  --color-surface: var(--surface);
+  --color-surface-subtle: var(--surface-subtle);
+  --color-surface-raised: var(--surface-raised);
+  --color-surface-inset: var(--surface-inset);
+  --color-border: var(--border-default);
+  --color-border-strong: var(--border-strong);
+  --color-muted: var(--text-tertiary);
+  --color-muted-strong: var(--text-secondary);
+  --color-primary: var(--brand-primary);
+  --color-primary-hover: var(--brand-primary-hover);
+  --color-primary-foreground: var(--brand-primary-foreground);
+  /* Selected or "new" things: the spotlight tint and the text on it. */
+  --color-primary-soft: var(--brand-soft);
+  --color-primary-ink: var(--brand-ink);
+  --color-accent: var(--accent);
+  --color-accent-strong: var(--accent-strong);
+  --color-accent-surface: var(--accent-surface);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent-contrast-foreground: var(--accent-contrast-foreground);
+  --color-info: var(--info);
+  --color-info-strong: var(--info-strong);
+  --color-info-surface: var(--info-surface);
+  --color-success: var(--success);
+  --color-success-strong: var(--success-strong);
+  --color-success-surface: var(--success-surface);
+  --color-danger: var(--danger);
+  --color-danger-strong: var(--danger-strong);
+  --color-danger-surface: var(--danger-surface);
+  --color-danger-foreground: var(--danger-foreground);
+  --color-media: var(--media-surface);
+  --color-media-foreground: var(--media-foreground);
+  --color-overlay: var(--overlay-surface);
+  --color-focus: var(--focus);
+  --color-bar: var(--surface-bar);
+  --color-panel: var(--surface-panel);
+  --color-surface-pressed: var(--surface-pressed);
+  --color-faint: var(--text-faint);
+  --color-divider: var(--border-divider);
+  --color-stale: var(--stale);
+  --color-stale-strong: var(--stale-strong);
+  --color-stale-surface: var(--stale-surface);
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  /* Display: the product name, page titles, and landing headlines (600, -2% tracking). */
+  --font-display: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
+  --text-2xs: var(--font-size-2xs);
+  --text-2xs--line-height: 1rem;
+  --text-xs: var(--font-size-xs);
+  --text-xs--line-height: 1.125rem;
+  --text-sm: var(--font-size-sm);
+  --text-sm--line-height: 1.25rem;
+  --text-base: var(--font-size-base);
+  --text-base--line-height: 1.375rem;
+  --text-lg: var(--font-size-lg);
+  --text-lg--line-height: 1.5rem;
+  --text-xl: var(--font-size-xl);
+  --text-xl--line-height: 1.625rem;
+  --text-2xl: var(--font-size-2xl);
+  --text-2xl--line-height: 1.875rem;
+  --text-3xl: var(--font-size-3xl);
+  --text-3xl--line-height: 2.25rem;
+  --text-4xl: var(--font-size-4xl);
+  --text-4xl--line-height: 2.5rem;
+  --spacing-control-sm: var(--control-height-sm);
+  --spacing-control: var(--control-height);
+  --spacing-control-lg: var(--control-height-lg);
+  --spacing-row: var(--row-height);
+  --spacing-row-lg: var(--row-height-lg);
+  --radius-control: 6px;
+  --radius-card: 8px;
+  --radius-pill: 999px;
+  --shadow-low: var(--elevation-1);
+  --shadow-mid: var(--elevation-2);
+  --shadow-high: var(--elevation-3);
+  --animate-tally: tally 1.6s ease-in-out infinite;
+  --animate-playhead: playhead 9s linear infinite;
+  --animate-rise: rise 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+
+  @keyframes tally {
+    0%,
+    100% {
+      opacity: 1;
+    }
+    50% {
+      opacity: 0.35;
+    }
+  }
+
+  @keyframes playhead {
+    from {
+      left: 0%;
+    }
+    to {
+      left: 100%;
+    }
+  }
+
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}
+
+/* Timecodes, durations, counters, costs: monospaced digits that never jump. */
+@utility timecode {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* A small label above a value or a group ("Source", "Voiceover"): never upper-cased (it
+   breaks Azerbaijani i/İ and reads as shouting in a dense layout). */
+@utility slate {
+  font-family: var(--font-sans);
+  font-size: var(--font-size-2xs);
+  line-height: 1rem;
+  font-weight: 500;
+  color: var(--text-tertiary);
+}
+
+/* The Animation workspace: it fills the screen under the app's bars (and the no-key banner),
+   and its viewer is as large as the bars, lanes, and player controls leave room for. */
+@utility workspace-height {
+  height: calc(100dvh - 5rem - var(--banner-height, 0px));
+}
+
+@utility viewer-portrait {
+  width: max(11rem, calc((100dvh - 29rem - var(--banner-height, 0px)) * 9 / 16));
+  max-width: 100%;
+}
+
+@utility viewer-landscape {
+  width: 100%;
+  max-width: max(20rem, calc((100dvh - 29rem - var(--banner-height, 0px)) * 16 / 9));
+}
+
+/* The actions under a workspace's scene list: one full-width button per row, its label left
+   aligned and free to take a second line (long Azerbaijani labels never clip or centre-wrap). */
+@utility workspace-actions {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  gap: 0.5rem;
+  max-height: 60%;
+  overflow-y: auto;
+  border-top: 1px solid var(--border-divider);
+  padding: 0.75rem;
+
+  & :where(div, span):has(> button) {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  & button {
+    width: 100%;
+    justify-content: flex-start;
+    text-align: left;
+  }
+}
+
+html {
+  background: var(--surface-background);
+  scroll-behavior: smooth;
+  scrollbar-color: var(--border-strong) transparent;
+}
+
+/* A stage's Continue bar is fixed to the bottom of the window (the page ends with room for
+   it, pb-28): keyboard focus, scene links, and scrollIntoView stop above it, never behind it. */
+html:has([data-continue-bar]) {
+  scroll-padding-bottom: 7rem;
+}
+
+body {
+  background: var(--surface-background);
+  color: var(--text-primary);
+  font-family: var(--font-inter), system-ui, sans-serif;
+  font-size: var(--font-size-sm);
+  line-height: 1.25rem;
+  font-feature-settings: "cv11", "ss01";
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--info-surface);
+  color: var(--text-primary);
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/*
+ * The logo sting and the loader (M39; `components/brand.tsx`, `plans/brand/BRAND.md` "Motion").
+ * The lit half turns on its hinge, the square's bottom-left corner (9, 53 in the mark's
+ * coordinates); at rest it is open 11 degrees. The sting plays once in 1.6 s: the lit half
+ * swings open (to 16 degrees, back to 9.5, settling at 11) from 0.16 s to 1.1 s, and the
+ * wordmark slides out from behind it from 0.56 s to 1.36 s, then holds. The loader opens and
+ * closes the lit half every 1.6 s. Reduced motion shows the final frame.
+ */
+.logo-sting-lid,
+.logo-loader-lid {
+  transform-box: view-box;
+  transform-origin: 9px 53px;
+  transform: rotate(11deg);
+}
+
+.logo-sting-lid {
+  animation: logo-lid 1.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* M40: the wordmark's reveal is a clip rect in user units (`brand.tsx`), never a CSS
+   `clip-path: inset()` on the group, whose box browsers resolve differently. */
+.logo-sting-reveal {
+  transform-box: view-box;
+  animation: logo-reveal 1.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.logo-sting-wordmark {
+  transform-box: view-box;
+  animation: logo-wordmark 1.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.logo-loader-lid {
+  animation: logo-breathe 1.6s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+}
+
+@keyframes logo-lid {
+  0%,
+  10% {
+    transform: rotate(0deg);
+  }
+  40% {
+    transform: rotate(16deg);
+  }
+  55% {
+    transform: rotate(9.5deg);
+  }
+  70%,
+  100% {
+    transform: rotate(11deg);
+  }
+}
+
+@keyframes logo-reveal {
+  0%,
+  35% {
+    transform: translateX(-150px);
+  }
+  85%,
+  100% {
+    transform: none;
+  }
+}
+
+@keyframes logo-wordmark {
+  0%,
+  35% {
+    transform: translateX(-14px);
+    opacity: 0;
+  }
+  85%,
+  100% {
+    transform: none;
+    opacity: 1;
+  }
+}
+
+@keyframes logo-breathe {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+  40%,
+  60% {
+    transform: rotate(11deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .logo-sting-lid,
+  .logo-sting-reveal,
+  .logo-sting-wordmark,
+  .logo-loader-lid {
+    animation: none;
+  }
+}
+
+/*
+ * M44, the landing page's motion. `.reveal` fades a block in as it scrolls into view: a CSS
+ * scroll-driven animation where the browser has `animation-timeline: view()`, otherwise
+ * `useReveal` (components/landing/reveal.ts) marks blocks `data-reveal="pending"` and then
+ * `"shown"` with an IntersectionObserver. Under reduced motion neither runs: everything is
+ * visible from the start. Only transform moves with the scroll (a block half-way in is never
+ * faded, so its text keeps its contrast); the fallback also fades, over 0.6 s. Nothing shifts
+ * the layout.
+ */
+@keyframes reveal-in {
+  from {
+    transform: translateY(32px);
+  }
+  to {
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .reveal {
+      animation: reveal-in linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 22%;
+    }
+  }
+
+  .reveal[data-reveal="pending"] {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+
+  .reveal[data-reveal="shown"] {
+    opacity: 1;
+    transform: none;
+    transition:
+      opacity 0.6s ease-out,
+      transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+
+  /* Illustrations "animating": a slow pan across a panorama (hero mockup, Try it demo). */
+  .pan-across {
+    animation: pan-across 6s cubic-bezier(0.37, 0, 0.63, 1) both;
+  }
+
+  /* A voice's waveform while it plays. */
+  .wave-bar {
+    animation: wave-bar 0.9s ease-in-out infinite alternate;
+  }
+
+  /* A storyboard frame being "drawn": wiped in from the left. */
+  .frame-wipe {
+    animation: frame-wipe 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+}
+
+/* Panoramas sit 135 % wide in a 16:9 frame; still, they show their middle. */
+.pan-strip {
+  transform: translateX(-13%);
+}
+
+@keyframes pan-across {
+  from {
+    transform: translateX(-2%) scale(1.02);
+  }
+  to {
+    transform: translateX(-24%) scale(1.06);
+  }
+}
+
+@keyframes wave-bar {
+  from {
+    transform: scaleY(0.35);
+  }
+  to {
+    transform: scaleY(1);
+  }
+}
+
+@keyframes frame-wipe {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+/*
+ * M45: Zoe (components/zoe.tsx) inlines her dark and light files, and the landing's stage
+ * screenshots come in both themes (M44); only the current theme's is shown. Dark is the
+ * default; "system" follows the device.
+ */
+:root[data-theme="light"] :is(.zoe-on-dark, .theme-dark-only),
+:root:not([data-theme="light"]):not([data-theme="system"]) :is(.zoe-on-light, .theme-light-only) {
+  display: none;
+}
+
+@media (prefers-color-scheme: light) {
+  :root[data-theme="system"] :is(.zoe-on-dark, .theme-dark-only) {
+    display: none;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root[data-theme="system"] :is(.zoe-on-light, .theme-light-only) {
+    display: none;
+  }
+}

@@ -1,0 +1,1377 @@
+{
+  "recorded": "Paddle sandbox, 2026-11-25 (M52 B4)",
+  "flow": "starter_renewal_failed_recovered",
+  "events": [
+    {
+      "data": {
+        "address_id": "add_01ehjycej6bz9145vkvth9jzye",
+        "billing_cycle": {
+          "frequency": 1,
+          "interval": "month"
+        },
+        "billing_details": null,
+        "business_id": null,
+        "canceled_at": null,
+        "collection_mode": "automatic",
+        "consent_requirements": [],
+        "created_at": "2026-11-25T11:08:46.563Z",
+        "currency_code": "USD",
+        "current_billing_period": {
+          "ends_at": "2026-12-25T11:08:45.692528Z",
+          "starts_at": "2026-11-25T11:08:45.692528Z"
+        },
+        "custom_data": {
+          "checkout_session_id": "{{checkout_session_id}}",
+          "user_id": "{{user_id}}"
+        },
+        "customer_id": "ctm_0112v7bw1h1b1t9t82mhjm2kjf",
+        "discount": null,
+        "first_billed_at": "2026-11-25T11:08:45.692528Z",
+        "id": "sub_01s73mmzxn9ezngr7zyb3630kh",
+        "import_meta": null,
+        "items": [
+          {
+            "created_at": "2026-11-25T11:08:46.563Z",
+            "next_billed_at": "2026-12-25T11:08:45.692528Z",
+            "previously_billed_at": "2026-11-25T11:08:45.692528Z",
+            "price": {
+              "billing_cycle": {
+                "frequency": 1,
+                "interval": "month"
+              },
+              "created_at": "2026-11-25T10:22:48.332Z",
+              "custom_data": {
+                "zoetale_code": "starter",
+                "zoetale_id": "928fa4cf-c533-44a2-9f5a-d2c7b47f0b29",
+                "zoetale_kind": "plan_price"
+              },
+              "description": "Zoetale plan starter month (928fa4cf-c533-44a2-9f5a-d2c7b47f0b29)",
+              "id": "pri_014hswvk7sdm8y0x0pyekp87ec",
+              "import_meta": null,
+              "name": "Monthly",
+              "product_id": "pro_01knty7tdxbjjqj08ve0126aja",
+              "quantity": {
+                "maximum": 1,
+                "minimum": 1
+              },
+              "status": "active",
+              "tax_mode": "location",
+              "trial_period": null,
+              "type": "standard",
+              "unit_price": {
+                "amount": "1200",
+                "currency_code": "USD"
+              },
+              "unit_price_overrides": [],
+              "updated_at": "2026-11-25T10:22:48.332Z"
+            },
+            "product": {
+              "created_at": "2026-11-25T10:22:47.822Z",
+              "custom_data": {
+                "zoetale_code": "starter",
+                "zoetale_id": "8f93572f-cb45-4e86-abb5-afcb76af8572",
+                "zoetale_kind": "plan"
+              },
+              "description": null,
+              "id": "pro_01knty7tdxbjjqj08ve0126aja",
+              "image_url": null,
+              "name": "Zoetale Starter",
+              "status": "active",
+              "tax_category": "saas",
+              "type": "standard",
+              "updated_at": "2026-11-25T10:22:47.822Z"
+            },
+            "quantity": 1,
+            "recurring": true,
+            "status": "active",
+            "trial_dates": null,
+            "updated_at": "2026-11-25T11:08:46.563Z"
+          }
+        ],
+        "next_billed_at": "2026-12-25T11:08:45.692528Z",
+        "paused_at": null,
+        "scheduled_change": null,
+        "started_at": "2026-11-25T11:08:45.692528Z",
+        "status": "active",
+        "transaction_id": "txn_01g6jrrfxq6gdrby6tecn9236f",
+        "updated_at": "2026-11-25T11:08:46.563Z"
+      },
+      "event_id": "evt_01tnxa3mdpmptj0pgeh1sjw7zp",
+      "event_type": "subscription.created",
+      "occurred_at": "2026-11-25T11:08:46.694012+00:00"
+    },
+    {
+      "data": {
+        "address_id": "add_01ehjycej6bz9145vkvth9jzye",
+        "billed_at": "2026-11-25T11:08:46.359164Z",
+        "billing_details": null,
+        "billing_period": {
+          "ends_at": "2026-12-25T11:08:45.692528Z",
+          "starts_at": "2026-11-25T11:08:45.692528Z"
+        },
+        "business_id": null,
+        "checkout": {
+          "url": "https://example.com/app/billing?_ptxn=txn_01g6jrrfxq6gdrby6tecn9236f"
+        },
+        "collection_mode": "automatic",
+        "created_at": "2026-11-25T11:08:14.440337Z",
+        "currency_code": "USD",
+        "custom_data": {
+          "checkout_session_id": "{{checkout_session_id}}",
+          "user_id": "{{user_id}}"
+        },
+        "customer_id": "ctm_0112v7bw1h1b1t9t82mhjm2kjf",
+        "details": {
+          "adjusted_payout_totals": {
+            "chargeback_fee": {
+              "amount": "0",
+              "original": null
+            },
+            "currency_code": "USD",
+            "earnings": "1090",
+            "exchange_rate": "1",
+            "fee": "110",
+            "retained_fee": "0",
+            "subtotal": "1200",
+            "tax": "0",
+            "total": "1200"
+          },
+          "adjusted_totals": {
+            "currency_code": "USD",
+            "earnings": "1090",
+            "fee": "110",
+            "grand_total": "1200",
+            "grand_total_tax": "0",
+            "retained_fee": "0",
+            "subtotal": "1200",
+            "tax": "0",
+            "total": "1200"
+          },
+          "line_items": [
+            {
+              "id": "txnitm_01m8968ns26vsvwq29kvb9zvzg",
+              "price_id": "pri_014hswvk7sdm8y0x0pyekp87ec",
+              "product": {
+                "created_at": "2026-11-25T10:22:47.822Z",
+                "custom_data": {
+                  "zoetale_code": "starter",
+                  "zoetale_id": "8f93572f-cb45-4e86-abb5-afcb76af8572",
+                  "zoetale_kind": "plan"
+                },
+                "description": null,
+                "id": "pro_01knty7tdxbjjqj08ve0126aja",
+                "image_url": null,
+                "name": "Zoetale Starter",
+                "status": "active",
+                "tax_category": "saas",
+                "type": "standard",
+                "updated_at": "2026-11-25T10:22:47.822Z"
+              },
+              "quantity": 1,
+              "tax_rate": "0",
+              "totals": {
+                "discount": "0",
+                "subtotal": "1200",
+                "tax": "0",
+                "total": "1200"
+              },
+              "unit_totals": {
+                "discount": "0",
+                "subtotal": "1200",
+                "tax": "0",
+                "total": "1200"
+              }
+            }
+          ],
+          "payout_totals": {
+            "balance": "0",
+            "credit": "0",
+            "credit_to_balance": "0",
+            "currency_code": "USD",
+            "discount": "0",
+            "earnings": "1090",
+            "exchange_rate": "1",
+            "fee": "110",
+            "fee_rate": "0.05",
+            "grand_total": "1200",
+            "grand_total_tax": "0",
+            "subtotal": "1200",
+            "tax": "0",
+            "total": "1200"
+          },
+          "tax_rates_used": [
+            {
+              "tax_rate": "0",
+              "totals": {
+                "discount": "0",
+                "subtotal": "1200",
+                "tax": "0",
+                "total": "1200"
+              }
+            }
+          ],
+          "totals": {
+            "balance": "0",
+            "credit": "0",
+            "credit_to_balance": "0",
+            "currency_code": "USD",
+            "discount": "0",
+            "earnings": "1090",
+            "fee": "110",
+            "grand_total": "1200",
+            "grand_total_tax": "0",
+            "subtotal": "1200",
+            "tax": "0",
+            "total": "1200"
+          }
+        },
+        "discount_id": null,
+        "id": "txn_01g6jrrfxq6gdrby6tecn9236f",
+        "invoice_id": "inv_01r8j3vxqfxdkhsv656jxgwhgj",
+        "invoice_number": "155046-10008",
+        "items": [
+          {
+            "price": {
+              "billing_cycle": {
+                "frequency": 1,
+                "interval": "month"
+              },
+              "created_at": "2026-11-25T10:22:48.332Z",
+              "custom_data": {
+                "zoetale_code": "starter",
+                "zoetale_id": "928fa4cf-c533-44a2-9f5a-d2c7b47f0b29",
+                "zoetale_kind": "plan_price"
+              },
+              "description": "Zoetale plan starter month (928fa4cf-c533-44a2-9f5a-d2c7b47f0b29)",
+              "id": "pri_014hswvk7sdm8y0x0pyekp87ec",
+              "name": "Monthly",
+              "product_id": "pro_01knty7tdxbjjqj08ve0126aja",
+              "quantity": {
+                "maximum": 1,
+                "minimum": 1
+              },
+              "status": "active",
+              "tax_mode": "location",
+              "trial_period": null,
+              "type": "standard",
+              "unit_price": {
+                "amount": "1200",
+                "currency_code": "USD"
+              },
+              "unit_price_overrides": [],
+              "updated_at": "2026-11-25T10:22:48.332Z"
+            },
+            "proration": null,
+            "quantity": 1
+          }
+        ],
+        "origin": "web",
+        "payments": [
+          {
+            "amount": "1200",
+            "captured_at": "2026-11-25T11:08:45.692528Z",
+            "created_at": "2026-11-25T11:08:16.858035Z",
+            "error_code": null,
+            "method_details": {
+              "card": {
+                "cardholder_name": "Test Buyer",
+                "expiry_month": 12,
+                "expiry_year": 2030,
+                "last4": "3184",
+                "type": "visa"
+              },
+              "paypal": null,
+              "south_korea_local_card": null,
+              "type": "card"
+            },
+            "payment_attempt_id": "54173b8a-5195-46d5-85bb-b9b37ef69844",
+            "payment_method_id": "paymtd_01m8968q3kedns53hpzx14qtqb",
+            "status": "captured",
+            "stored_payment_method_id": "ad66bad8-b32a-42eb-833a-25c183afa77b"
+          }
+        ],
+        "receipt_data": null,
+        "revised_at": null,
+        "status": "completed",
+        "subscription_id": "sub_01s73mmzxn9ezngr7zyb3630kh",
+        "updated_at": "2026-11-25T11:08:47.688690829Z"
+      },
+      "event_id": "evt_01abnz512q8wkjnrarh2k4sk49",
+      "event_type": "transaction.completed",
+      "occurred_at": "2026-11-25T11:08:47.696057+00:00"
+    },
+    {
+      "data": {
+        "address_id": "add_01ehjycej6bz9145vkvth9jzye",
+        "billing_cycle": {
+          "frequency": 1,
+          "interval": "month"
+        },
+        "billing_details": null,
+        "business_id": null,
+        "canceled_at": null,
+        "collection_mode": "automatic",
+        "consent_requirements": [],
+        "created_at": "2026-11-25T11:08:46.563Z",
+        "currency_code": "USD",
+        "current_billing_period": {
+          "ends_at": "2026-12-25T11:08:45.692528Z",
+          "starts_at": "2026-11-25T11:08:45.692528Z"
+        },
+        "custom_data": {
+          "checkout_session_id": "{{checkout_session_id}}",
+          "user_id": "{{user_id}}"
+        },
+        "customer_id": "ctm_0112v7bw1h1b1t9t82mhjm2kjf",
+        "discount": null,
+        "first_billed_at": "2026-11-25T11:08:45.692528Z",
+        "id": "sub_01s73mmzxn9ezngr7zyb3630kh",
+        "import_meta": null,
+        "items": [
+          {
+            "created_at": "2026-11-25T11:08:46.563Z",
+            "next_billed_at": "2026-12-25T11:08:45.692528Z",
+            "previously_billed_at": "2026-11-25T11:08:45.692528Z",
+            "price": {
+              "billing_cycle": {
+                "frequency": 1,
+                "interval": "month"
+              },
+              "created_at": "2026-11-25T10:22:48.332Z",
+              "custom_data": {
+                "zoetale_code": "starter",
+                "zoetale_id": "928fa4cf-c533-44a2-9f5a-d2c7b47f0b29",
+                "zoetale_kind": "plan_price"
+              },
+              "description": "Zoetale plan starter month (928fa4cf-c533-44a2-9f5a-d2c7b47f0b29)",
+              "id": "pri_014hswvk7sdm8y0x0pyekp87ec",
+              "import_meta": null,
+              "name": "Monthly",
+              "product_id": "pro_01knty7tdxbjjqj08ve0126aja",
+              "quantity": {
+                "maximum": 1,
+                "minimum": 1
+              },
+              "status": "active",
+              "tax_mode": "location",
+              "trial_period": null,
+              "type": "standard",
+              "unit_price": {
+                "amount": "1200",
+                "currency_code": "USD"
+              },
+              "unit_price_overrides": [],
+              "updated_at": "2026-11-25T10:22:48.332Z"
+            },
+            "product": {
+              "created_at": "2026-11-25T10:22:47.822Z",
+              "custom_data": {
+                "zoetale_code": "starter",
+                "zoetale_id": "8f93572f-cb45-4e86-abb5-afcb76af8572",
+                "zoetale_kind": "plan"
+              },
+              "description": null,
+              "id": "pro_01knty7tdxbjjqj08ve0126aja",
+              "image_url": null,
+              "name": "Zoetale Starter",
+              "status": "active",
+              "tax_category": "saas",
+              "type": "standard",
+              "updated_at": "2026-11-25T10:22:47.822Z"
+            },
+            "quantity": 1,
+            "recurring": true,
+            "status": "active",
+            "trial_dates": null,
+            "updated_at": "2026-11-25T11:08:46.563Z"
+          }
+        ],
+        "next_billed_at": "2026-12-25T11:08:45.692528Z",
+        "paused_at": null,
+        "scheduled_change": null,
+        "started_at": "2026-11-25T11:08:45.692528Z",
+        "status": "active",
+        "updated_at": "2026-11-25T11:08:46.563Z"
+      },
+      "event_id": "evt_01djxhymycvq8pc4vyfegm7fj9",
+      "event_type": "subscription.activated",
+      "occurred_at": "2026-11-25T11:08:46.694012+00:00"
+    },
+    {
+      "data": {
+        "address_id": "add_01ehjycej6bz9145vkvth9jzye",
+        "billing_cycle": {
+          "frequency": 1,
+          "interval": "month"
+        },
+        "billing_details": null,
+        "business_id": null,
+        "canceled_at": null,
+        "collection_mode": "automatic",
+        "consent_requirements": [],
+        "created_at": "2026-11-25T11:08:46.563Z",
+        "currency_code": "USD",
+        "current_billing_period": {
+          "ends_at": "2026-11-25T11:40:10Z",
+          "starts_at": "2026-11-25T11:08:45.692528Z"
+        },
+        "custom_data": {
+          "checkout_session_id": "{{checkout_session_id}}",
+          "user_id": "{{user_id}}"
+        },
+        "customer_id": "ctm_0112v7bw1h1b1t9t82mhjm2kjf",
+        "discount": null,
+        "first_billed_at": "2026-11-25T11:08:45.692528Z",
+        "id": "sub_01s73mmzxn9ezngr7zyb3630kh",
+        "import_meta": null,
+        "items": [
+          {
+            "created_at": "2026-11-25T11:08:46.563Z",
+            "next_billed_at": "2026-11-25T11:40:10Z",
+            "previously_billed_at": "2026-11-25T11:08:45.692528Z",
+            "price": {
+              "billing_cycle": {
+                "frequency": 1,
+                "interval": "month"
+              },
+              "created_at": "2026-11-25T10:22:48.332Z",
+              "custom_data": {
+                "zoetale_code": "starter",
+                "zoetale_id": "928fa4cf-c533-44a2-9f5a-d2c7b47f0b29",
+                "zoetale_kind": "plan_price"
+              },
+              "description": "Zoetale plan starter month (928fa4cf-c533-44a2-9f5a-d2c7b47f0b29)",
+              "id": "pri_014hswvk7sdm8y0x0pyekp87ec",
+              "import_meta": null,
+              "name": "Monthly",
+              "product_id": "pro_01knty7tdxbjjqj08ve0126aja",
+              "quantity": {
+                "maximum": 1,
+                "minimum": 1
+              },
+              "status": "active",
+              "tax_mode": "location",
+              "trial_period": null,
+              "type": "standard",
+              "unit_price": {
+                "amount": "1200",
+                "currency_code": "USD"
+              },
+              "unit_price_overrides": [],
+              "updated_at": "2026-11-25T10:22:48.332Z"
+            },
+            "product": {
+              "created_at": "2026-11-25T10:22:47.822Z",
+              "custom_data": {
+                "zoetale_code": "starter",
+                "zoetale_id": "8f93572f-cb45-4e86-abb5-afcb76af8572",
+                "zoetale_kind": "plan"
+              },
+              "description": null,
+              "id": "pro_01knty7tdxbjjqj08ve0126aja",
+              "image_url": null,
+              "name": "Zoetale Starter",
+              "status": "active",
+              "tax_category": "saas",
+              "type": "standard",
+              "updated_at": "2026-11-25T10:22:47.822Z"
+            },
+            "quantity": 1,
+            "recurring": true,
+            "status": "active",
+            "trial_dates": null,
+            "updated_at": "2026-11-25T11:09:11.9Z"
+          }
+        ],
+        "next_billed_at": "2026-11-25T11:40:10Z",
+        "paused_at": null,
+        "scheduled_change": null,
+        "started_at": "2026-11-25T11:08:45.692528Z",
+        "status": "active",
+        "updated_at": "2026-11-25T11:09:11.901Z"
+      },
+      "event_id": "evt_01psqqgxysqjm6vz5333bzb4by",
+      "event_type": "subscription.updated",
+      "occurred_at": "2026-11-25T11:09:12.068786+00:00"
+    },
+    {
+      "data": {
+        "address_id": "add_01ehjycej6bz9145vkvth9jzye",
+        "billing_cycle": {
+          "frequency": 1,
+          "interval": "month"
+        },
+        "billing_details": null,
+        "business_id": null,
+        "canceled_at": null,
+        "collection_mode": "automatic",
+        "consent_requirements": [],
+        "created_at": "2026-11-25T11:08:46.563Z",
+        "currency_code": "USD",
+        "current_billing_period": {
+          "ends_at": "2026-12-25T11:40:10Z",
+          "starts_at": "2026-11-25T11:40:10Z"
+        },
+        "custom_data": {
+          "checkout_session_id": "{{checkout_session_id}}",
+          "user_id": "{{user_id}}"
+        },
+        "customer_id": "ctm_0112v7bw1h1b1t9t82mhjm2kjf",
+        "discount": null,
+        "first_billed_at": "2026-11-25T11:08:45.692528Z",
+        "id": "sub_01s73mmzxn9ezngr7zyb3630kh",
+        "import_meta": null,
+        "items": [
+          {
+            "created_at": "2026-11-25T11:08:46.563Z",
+            "next_billed_at": "2026-12-25T11:40:10Z",
+            "previously_billed_at": "2026-11-25T11:40:10Z",
+            "price": {
+              "billing_cycle": {
+                "frequency": 1,
+                "interval": "month"
+              },
+              "created_at": "2026-11-25T10:22:48.332Z",
+              "custom_data": {
+                "zoetale_code": "starter",
+                "zoetale_id": "928fa4cf-c533-44a2-9f5a-d2c7b47f0b29",
+                "zoetale_kind": "plan_price"
+              },
+              "description": "Zoetale plan starter month (928fa4cf-c533-44a2-9f5a-d2c7b47f0b29)",
+              "id": "pri_014hswvk7sdm8y0x0pyekp87ec",
+              "import_meta": null,
+              "name": "Monthly",
+              "product_id": "pro_01knty7tdxbjjqj08ve0126aja",
+              "quantity": {
+                "maximum": 1,
+                "minimum": 1
+              },
+              "status": "active",
+              "tax_mode": "location",
+              "trial_period": null,
+              "type": "standard",
+              "unit_price": {
+                "amount": "1200",
+                "currency_code": "USD"
+              },
+              "unit_price_overrides": [],
+              "updated_at": "2026-11-25T10:22:48.332Z"
+            },
+            "product": {
+              "created_at": "2026-11-25T10:22:47.822Z",
+              "custom_data": {
+                "zoetale_code": "starter",
+                "zoetale_id": "8f93572f-cb45-4e86-abb5-afcb76af8572",
+                "zoetale_kind": "plan"
+              },
+              "description": null,
+              "id": "pro_01knty7tdxbjjqj08ve0126aja",
+              "image_url": null,
+              "name": "Zoetale Starter",
+              "status": "active",
+              "tax_category": "saas",
+              "type": "standard",
+              "updated_at": "2026-11-25T10:22:47.822Z"
+            },
+            "quantity": 1,
+            "recurring": true,
+            "status": "active",
+            "trial_dates": null,
+            "updated_at": "2026-11-25T11:41:01.719Z"
+          }
+        ],
+        "next_billed_at": "2026-12-25T11:40:10Z",
+        "paused_at": null,
+        "scheduled_change": null,
+        "started_at": "2026-11-25T11:08:45.692528Z",
+        "status": "active",
+        "updated_at": "2026-11-25T11:41:01.718Z"
+      },
+      "event_id": "evt_01x098k2sv60011wyw7k4sssva",
+      "event_type": "subscription.updated",
+      "occurred_at": "2026-11-25T11:41:02.031689+00:00"
+    },
+    {
+      "data": {
+        "address_id": "add_01ehjycej6bz9145vkvth9jzye",
+        "billed_at": "2026-11-25T11:41:02.205182Z",
+        "billing_details": null,
+        "billing_period": {
+          "ends_at": "2026-12-25T11:40:10Z",
+          "starts_at": "2026-11-25T11:40:10Z"
+        },
+        "business_id": null,
+        "checkout": {
+          "url": "https://example.com/app/billing?_ptxn=txn_014msqmdfjx45mt8nz9b12pbaw"
+        },
+        "collection_mode": "automatic",
+        "created_at": "2026-11-25T11:41:02.277777Z",
+        "currency_code": "USD",
+        "custom_data": {
+          "checkout_session_id": "{{checkout_session_id}}",
+          "user_id": "{{user_id}}"
+        },
+        "customer_id": "ctm_0112v7bw1h1b1t9t82mhjm2kjf",
+        "details": {
+          "adjusted_payout_totals": null,
+          "adjusted_totals": {
+            "currency_code": "USD",
+            "earnings": null,
+            "fee": null,
+            "grand_total": "1200",
+            "grand_total_tax": "0",
+            "retained_fee": "0",
+            "subtotal": "1200",
+            "tax": "0",
+            "total": "1200"
+          },
+          "line_items": [
+            {
+              "id": "txnitm_01m8984pcp48tkmsmx6zkzz2hk",
+              "price_id": "pri_014hswvk7sdm8y0x0pyekp87ec",
+              "product": {
+                "created_at": "2026-11-25T10:22:47.822Z",
+                "custom_data": {
+                  "zoetale_code": "starter",
+                  "zoetale_id": "8f93572f-cb45-4e86-abb5-afcb76af8572",
+                  "zoetale_kind": "plan"
+                },
+                "description": null,
+                "id": "pro_01knty7tdxbjjqj08ve0126aja",
+                "image_url": null,
+                "name": "Zoetale Starter",
+                "status": "active",
+                "tax_category": "saas",
+                "type": "standard",
+                "updated_at": "2026-11-25T10:22:47.822Z"
+              },
+              "quantity": 1,
+              "tax_rate": "0",
+              "totals": {
+                "discount": "0",
+                "subtotal": "1200",
+                "tax": "0",
+                "total": "1200"
+              },
+              "unit_totals": {
+                "discount": "0",
+                "subtotal": "1200",
+                "tax": "0",
+                "total": "1200"
+              }
+            }
+          ],
+          "payout_totals": null,
+          "tax_rates_used": [
+            {
+              "tax_rate": "0",
+              "totals": {
+                "discount": "0",
+                "subtotal": "1200",
+                "tax": "0",
+                "total": "1200"
+              }
+            }
+          ],
+          "totals": {
+            "balance": "1200",
+            "credit": "0",
+            "credit_to_balance": "0",
+            "currency_code": "USD",
+            "discount": "0",
+            "earnings": null,
+            "fee": null,
+            "grand_total": "1200",
+            "grand_total_tax": "0",
+            "subtotal": "1200",
+            "tax": "0",
+            "total": "1200"
+          }
+        },
+        "discount_id": null,
+        "id": "txn_014msqmdfjx45mt8nz9b12pbaw",
+        "invoice_id": null,
+        "invoice_number": null,
+        "items": [
+          {
+            "price": {
+              "billing_cycle": {
+                "frequency": 1,
+                "interval": "month"
+              },
+              "created_at": "2026-11-25T10:22:48.332Z",
+              "custom_data": {
+                "zoetale_code": "starter",
+                "zoetale_id": "928fa4cf-c533-44a2-9f5a-d2c7b47f0b29",
+                "zoetale_kind": "plan_price"
+              },
+              "description": "Zoetale plan starter month (928fa4cf-c533-44a2-9f5a-d2c7b47f0b29)",
+              "id": "pri_014hswvk7sdm8y0x0pyekp87ec",
+              "name": "Monthly",
+              "product_id": "pro_01knty7tdxbjjqj08ve0126aja",
+              "quantity": {
+                "maximum": 1,
+                "minimum": 1
+              },
+              "status": "active",
+              "tax_mode": "location",
+              "trial_period": null,
+              "type": "standard",
+              "unit_price": {
+                "amount": "1200",
+                "currency_code": "USD"
+              },
+              "unit_price_overrides": [],
+              "updated_at": "2026-11-25T10:22:48.332Z"
+            },
+            "proration": null,
+            "quantity": 1
+          }
+        ],
+        "origin": "subscription_recurring",
+        "payments": [
+          {
+            "amount": "1200",
+            "captured_at": null,
+            "created_at": "2026-11-25T11:41:02.355456Z",
+            "error_code": "authentication_failed",
+            "method_details": {
+              "card": {
+                "cardholder_name": "Test Buyer",
+                "expiry_month": 12,
+                "expiry_year": 2030,
+                "last4": "3184",
+                "type": "visa"
+              },
+              "paypal": null,
+              "south_korea_local_card": null,
+              "type": "card"
+            },
+            "payment_attempt_id": "7949fe7f-d85f-4f24-8b0a-4c0bc781c8b1",
+            "payment_method_id": "paymtd_01m8968q3kedns53hpzx14qtqb",
+            "status": "error",
+            "stored_payment_method_id": "ad66bad8-b32a-42eb-833a-25c183afa77b"
+          }
+        ],
+        "receipt_data": null,
+        "revised_at": null,
+        "status": "billed",
+        "subscription_id": "sub_01s73mmzxn9ezngr7zyb3630kh",
+        "updated_at": "2026-11-25T11:41:02.277777Z"
+      },
+      "event_id": "evt_014bpm434d9kvg5cyav8gmz4cw",
+      "event_type": "transaction.payment_failed",
+      "occurred_at": "2026-11-25T11:41:04.191238+00:00"
+    },
+    {
+      "data": {
+        "address_id": "add_01ehjycej6bz9145vkvth9jzye",
+        "billing_cycle": {
+          "frequency": 1,
+          "interval": "month"
+        },
+        "billing_details": null,
+        "business_id": null,
+        "canceled_at": null,
+        "collection_mode": "automatic",
+        "consent_requirements": [],
+        "created_at": "2026-11-25T11:08:46.563Z",
+        "currency_code": "USD",
+        "current_billing_period": {
+          "ends_at": "2026-12-25T11:40:10Z",
+          "starts_at": "2026-11-25T11:40:10Z"
+        },
+        "custom_data": {
+          "checkout_session_id": "{{checkout_session_id}}",
+          "user_id": "{{user_id}}"
+        },
+        "customer_id": "ctm_0112v7bw1h1b1t9t82mhjm2kjf",
+        "discount": null,
+        "first_billed_at": "2026-11-25T11:08:45.692528Z",
+        "id": "sub_01s73mmzxn9ezngr7zyb3630kh",
+        "import_meta": null,
+        "items": [
+          {
+            "created_at": "2026-11-25T11:08:46.563Z",
+            "next_billed_at": "2026-12-25T11:40:10Z",
+            "previously_billed_at": "2026-11-25T11:40:10Z",
+            "price": {
+              "billing_cycle": {
+                "frequency": 1,
+                "interval": "month"
+              },
+              "created_at": "2026-11-25T10:22:48.332Z",
+              "custom_data": {
+                "zoetale_code": "starter",
+                "zoetale_id": "928fa4cf-c533-44a2-9f5a-d2c7b47f0b29",
+                "zoetale_kind": "plan_price"
+              },
+              "description": "Zoetale plan starter month (928fa4cf-c533-44a2-9f5a-d2c7b47f0b29)",
+              "id": "pri_014hswvk7sdm8y0x0pyekp87ec",
+              "import_meta": null,
+              "name": "Monthly",
+              "product_id": "pro_01knty7tdxbjjqj08ve0126aja",
+              "quantity": {
+                "maximum": 1,
+                "minimum": 1
+              },
+              "status": "active",
+              "tax_mode": "location",
+              "trial_period": null,
+              "type": "standard",
+              "unit_price": {
+                "amount": "1200",
+                "currency_code": "USD"
+              },
+              "unit_price_overrides": [],
+              "updated_at": "2026-11-25T10:22:48.332Z"
+            },
+            "product": {
+              "created_at": "2026-11-25T10:22:47.822Z",
+              "custom_data": {
+                "zoetale_code": "starter",
+                "zoetale_id": "8f93572f-cb45-4e86-abb5-afcb76af8572",
+                "zoetale_kind": "plan"
+              },
+              "description": null,
+              "id": "pro_01knty7tdxbjjqj08ve0126aja",
+              "image_url": null,
+              "name": "Zoetale Starter",
+              "status": "active",
+              "tax_category": "saas",
+              "type": "standard",
+              "updated_at": "2026-11-25T10:22:47.822Z"
+            },
+            "quantity": 1,
+            "recurring": true,
+            "status": "active",
+            "trial_dates": null,
+            "updated_at": "2026-11-25T11:41:04.451Z"
+          }
+        ],
+        "next_billed_at": "2026-12-25T11:40:10Z",
+        "paused_at": null,
+        "scheduled_change": null,
+        "started_at": "2026-11-25T11:08:45.692528Z",
+        "status": "past_due",
+        "updated_at": "2026-11-25T11:41:04.453Z"
+      },
+      "event_id": "evt_01xggwxpvz4g1jygkra1kr9s5q",
+      "event_type": "subscription.past_due",
+      "occurred_at": "2026-11-25T11:41:04.615819+00:00"
+    },
+    {
+      "data": {
+        "address_id": "add_01ehjycej6bz9145vkvth9jzye",
+        "billing_cycle": {
+          "frequency": 1,
+          "interval": "month"
+        },
+        "billing_details": null,
+        "business_id": null,
+        "canceled_at": null,
+        "collection_mode": "automatic",
+        "consent_requirements": [],
+        "created_at": "2026-11-25T11:08:46.563Z",
+        "currency_code": "USD",
+        "current_billing_period": {
+          "ends_at": "2026-12-25T11:40:10Z",
+          "starts_at": "2026-11-25T11:40:10Z"
+        },
+        "custom_data": {
+          "checkout_session_id": "{{checkout_session_id}}",
+          "user_id": "{{user_id}}"
+        },
+        "customer_id": "ctm_0112v7bw1h1b1t9t82mhjm2kjf",
+        "discount": null,
+        "first_billed_at": "2026-11-25T11:08:45.692528Z",
+        "id": "sub_01s73mmzxn9ezngr7zyb3630kh",
+        "import_meta": null,
+        "items": [
+          {
+            "created_at": "2026-11-25T11:08:46.563Z",
+            "next_billed_at": "2026-12-25T11:40:10Z",
+            "previously_billed_at": "2026-11-25T11:40:10Z",
+            "price": {
+              "billing_cycle": {
+                "frequency": 1,
+                "interval": "month"
+              },
+              "created_at": "2026-11-25T10:22:48.332Z",
+              "custom_data": {
+                "zoetale_code": "starter",
+                "zoetale_id": "928fa4cf-c533-44a2-9f5a-d2c7b47f0b29",
+                "zoetale_kind": "plan_price"
+              },
+              "description": "Zoetale plan starter month (928fa4cf-c533-44a2-9f5a-d2c7b47f0b29)",
+              "id": "pri_014hswvk7sdm8y0x0pyekp87ec",
+              "import_meta": null,
+              "name": "Monthly",
+              "product_id": "pro_01knty7tdxbjjqj08ve0126aja",
+              "quantity": {
+                "maximum": 1,
+                "minimum": 1
+              },
+              "status": "active",
+              "tax_mode": "location",
+              "trial_period": null,
+              "type": "standard",
+              "unit_price": {
+                "amount": "1200",
+                "currency_code": "USD"
+              },
+              "unit_price_overrides": [],
+              "updated_at": "2026-11-25T10:22:48.332Z"
+            },
+            "product": {
+              "created_at": "2026-11-25T10:22:47.822Z",
+              "custom_data": {
+                "zoetale_code": "starter",
+                "zoetale_id": "8f93572f-cb45-4e86-abb5-afcb76af8572",
+                "zoetale_kind": "plan"
+              },
+              "description": null,
+              "id": "pro_01knty7tdxbjjqj08ve0126aja",
+              "image_url": null,
+              "name": "Zoetale Starter",
+              "status": "active",
+              "tax_category": "saas",
+              "type": "standard",
+              "updated_at": "2026-11-25T10:22:47.822Z"
+            },
+            "quantity": 1,
+            "recurring": true,
+            "status": "active",
+            "trial_dates": null,
+            "updated_at": "2026-11-25T11:41:04.451Z"
+          }
+        ],
+        "next_billed_at": "2026-12-25T11:40:10Z",
+        "paused_at": null,
+        "scheduled_change": null,
+        "started_at": "2026-11-25T11:08:45.692528Z",
+        "status": "past_due",
+        "updated_at": "2026-11-25T11:41:04.453Z"
+      },
+      "event_id": "evt_01phjxfqv5rwtkm7nyf8nvmtb0",
+      "event_type": "subscription.updated",
+      "occurred_at": "2026-11-25T11:41:04.615819+00:00"
+    },
+    {
+      "data": {
+        "address_id": "add_01ehjycej6bz9145vkvth9jzye",
+        "billing_cycle": {
+          "frequency": 1,
+          "interval": "month"
+        },
+        "billing_details": null,
+        "business_id": null,
+        "canceled_at": null,
+        "collection_mode": "automatic",
+        "consent_requirements": [],
+        "created_at": "2026-11-25T11:08:46.563Z",
+        "currency_code": "USD",
+        "current_billing_period": {
+          "ends_at": "2026-12-25T11:40:10Z",
+          "starts_at": "2026-11-25T11:40:10Z"
+        },
+        "custom_data": {
+          "checkout_session_id": "{{checkout_session_id}}",
+          "user_id": "{{user_id}}"
+        },
+        "customer_id": "ctm_0112v7bw1h1b1t9t82mhjm2kjf",
+        "discount": null,
+        "first_billed_at": "2026-11-25T11:08:45.692528Z",
+        "id": "sub_01s73mmzxn9ezngr7zyb3630kh",
+        "import_meta": null,
+        "items": [
+          {
+            "created_at": "2026-11-25T11:08:46.563Z",
+            "next_billed_at": "2026-12-25T11:40:10Z",
+            "previously_billed_at": "2026-11-25T11:40:10Z",
+            "price": {
+              "billing_cycle": {
+                "frequency": 1,
+                "interval": "month"
+              },
+              "created_at": "2026-11-25T10:22:48.332Z",
+              "custom_data": {
+                "zoetale_code": "starter",
+                "zoetale_id": "928fa4cf-c533-44a2-9f5a-d2c7b47f0b29",
+                "zoetale_kind": "plan_price"
+              },
+              "description": "Zoetale plan starter month (928fa4cf-c533-44a2-9f5a-d2c7b47f0b29)",
+              "id": "pri_014hswvk7sdm8y0x0pyekp87ec",
+              "import_meta": null,
+              "name": "Monthly",
+              "product_id": "pro_01knty7tdxbjjqj08ve0126aja",
+              "quantity": {
+                "maximum": 1,
+                "minimum": 1
+              },
+              "status": "active",
+              "tax_mode": "location",
+              "trial_period": null,
+              "type": "standard",
+              "unit_price": {
+                "amount": "1200",
+                "currency_code": "USD"
+              },
+              "unit_price_overrides": [],
+              "updated_at": "2026-11-25T10:22:48.332Z"
+            },
+            "product": {
+              "created_at": "2026-11-25T10:22:47.822Z",
+              "custom_data": {
+                "zoetale_code": "starter",
+                "zoetale_id": "8f93572f-cb45-4e86-abb5-afcb76af8572",
+                "zoetale_kind": "plan"
+              },
+              "description": null,
+              "id": "pro_01knty7tdxbjjqj08ve0126aja",
+              "image_url": null,
+              "name": "Zoetale Starter",
+              "status": "active",
+              "tax_category": "saas",
+              "type": "standard",
+              "updated_at": "2026-11-25T10:22:47.822Z"
+            },
+            "quantity": 1,
+            "recurring": true,
+            "status": "active",
+            "trial_dates": null,
+            "updated_at": "2026-11-25T11:50:53.566Z"
+          }
+        ],
+        "next_billed_at": "2026-12-25T11:40:10Z",
+        "paused_at": null,
+        "scheduled_change": null,
+        "started_at": "2026-11-25T11:08:45.692528Z",
+        "status": "active",
+        "updated_at": "2026-11-25T11:50:53.567Z"
+      },
+      "event_id": "evt_01s15b8f5q0vf1t5k8xb8bsfvq",
+      "event_type": "subscription.updated",
+      "occurred_at": "2026-11-25T11:50:53.731655+00:00"
+    },
+    {
+      "data": {
+        "address_id": "add_01ehjycej6bz9145vkvth9jzye",
+        "billing_cycle": {
+          "frequency": 1,
+          "interval": "month"
+        },
+        "billing_details": null,
+        "business_id": null,
+        "canceled_at": null,
+        "collection_mode": "automatic",
+        "consent_requirements": [],
+        "created_at": "2026-11-25T11:08:46.563Z",
+        "currency_code": "USD",
+        "current_billing_period": {
+          "ends_at": "2026-12-25T11:40:10Z",
+          "starts_at": "2026-11-25T11:40:10Z"
+        },
+        "custom_data": {
+          "checkout_session_id": "{{checkout_session_id}}",
+          "user_id": "{{user_id}}"
+        },
+        "customer_id": "ctm_0112v7bw1h1b1t9t82mhjm2kjf",
+        "discount": null,
+        "first_billed_at": "2026-11-25T11:08:45.692528Z",
+        "id": "sub_01s73mmzxn9ezngr7zyb3630kh",
+        "import_meta": null,
+        "items": [
+          {
+            "created_at": "2026-11-25T11:08:46.563Z",
+            "next_billed_at": "2026-12-25T11:40:10Z",
+            "previously_billed_at": "2026-11-25T11:40:10Z",
+            "price": {
+              "billing_cycle": {
+                "frequency": 1,
+                "interval": "month"
+              },
+              "created_at": "2026-11-25T10:22:48.332Z",
+              "custom_data": {
+                "zoetale_code": "starter",
+                "zoetale_id": "928fa4cf-c533-44a2-9f5a-d2c7b47f0b29",
+                "zoetale_kind": "plan_price"
+              },
+              "description": "Zoetale plan starter month (928fa4cf-c533-44a2-9f5a-d2c7b47f0b29)",
+              "id": "pri_014hswvk7sdm8y0x0pyekp87ec",
+              "import_meta": null,
+              "name": "Monthly",
+              "product_id": "pro_01knty7tdxbjjqj08ve0126aja",
+              "quantity": {
+                "maximum": 1,
+                "minimum": 1
+              },
+              "status": "active",
+              "tax_mode": "location",
+              "trial_period": null,
+              "type": "standard",
+              "unit_price": {
+                "amount": "1200",
+                "currency_code": "USD"
+              },
+              "unit_price_overrides": [],
+              "updated_at": "2026-11-25T10:22:48.332Z"
+            },
+            "product": {
+              "created_at": "2026-11-25T10:22:47.822Z",
+              "custom_data": {
+                "zoetale_code": "starter",
+                "zoetale_id": "8f93572f-cb45-4e86-abb5-afcb76af8572",
+                "zoetale_kind": "plan"
+              },
+              "description": null,
+              "id": "pro_01knty7tdxbjjqj08ve0126aja",
+              "image_url": null,
+              "name": "Zoetale Starter",
+              "status": "active",
+              "tax_category": "saas",
+              "type": "standard",
+              "updated_at": "2026-11-25T10:22:47.822Z"
+            },
+            "quantity": 1,
+            "recurring": true,
+            "status": "active",
+            "trial_dates": null,
+            "updated_at": "2026-11-25T11:50:53.566Z"
+          }
+        ],
+        "next_billed_at": "2026-12-25T11:40:10Z",
+        "paused_at": null,
+        "scheduled_change": null,
+        "started_at": "2026-11-25T11:08:45.692528Z",
+        "status": "active",
+        "updated_at": "2026-11-25T11:50:53.567Z"
+      },
+      "event_id": "evt_01cckze8kdrstkfscbxjnedtpr",
+      "event_type": "subscription.activated",
+      "occurred_at": "2026-11-25T11:50:53.731655+00:00"
+    },
+    {
+      "data": {
+        "address_id": "add_01ehjycej6bz9145vkvth9jzye",
+        "billed_at": "2026-11-25T11:41:02.205182Z",
+        "billing_details": null,
+        "billing_period": {
+          "ends_at": "2026-12-25T11:40:10Z",
+          "starts_at": "2026-11-25T11:40:10Z"
+        },
+        "business_id": null,
+        "checkout": {
+          "url": "https://example.com/app/billing?_ptxn=txn_014msqmdfjx45mt8nz9b12pbaw"
+        },
+        "collection_mode": "automatic",
+        "created_at": "2026-11-25T11:41:02.277777Z",
+        "currency_code": "USD",
+        "custom_data": {
+          "checkout_session_id": "{{checkout_session_id}}",
+          "user_id": "{{user_id}}"
+        },
+        "customer_id": "ctm_0112v7bw1h1b1t9t82mhjm2kjf",
+        "details": {
+          "adjusted_payout_totals": {
+            "chargeback_fee": {
+              "amount": "0",
+              "original": null
+            },
+            "currency_code": "USD",
+            "earnings": "1090",
+            "exchange_rate": "1",
+            "fee": "110",
+            "retained_fee": "0",
+            "subtotal": "1200",
+            "tax": "0",
+            "total": "1200"
+          },
+          "adjusted_totals": {
+            "currency_code": "USD",
+            "earnings": "1090",
+            "fee": "110",
+            "grand_total": "1200",
+            "grand_total_tax": "0",
+            "retained_fee": "0",
+            "subtotal": "1200",
+            "tax": "0",
+            "total": "1200"
+          },
+          "line_items": [
+            {
+              "id": "txnitm_01m8984pcp48tkmsmx6zkzz2hk",
+              "price_id": "pri_014hswvk7sdm8y0x0pyekp87ec",
+              "product": {
+                "created_at": "2026-11-25T10:22:47.822Z",
+                "custom_data": {
+                  "zoetale_code": "starter",
+                  "zoetale_id": "8f93572f-cb45-4e86-abb5-afcb76af8572",
+                  "zoetale_kind": "plan"
+                },
+                "description": null,
+                "id": "pro_01knty7tdxbjjqj08ve0126aja",
+                "image_url": null,
+                "name": "Zoetale Starter",
+                "status": "active",
+                "tax_category": "saas",
+                "type": "standard",
+                "updated_at": "2026-11-25T10:22:47.822Z"
+              },
+              "quantity": 1,
+              "tax_rate": "0",
+              "totals": {
+                "discount": "0",
+                "subtotal": "1200",
+                "tax": "0",
+                "total": "1200"
+              },
+              "unit_totals": {
+                "discount": "0",
+                "subtotal": "1200",
+                "tax": "0",
+                "total": "1200"
+              }
+            }
+          ],
+          "payout_totals": {
+            "balance": "0",
+            "credit": "0",
+            "credit_to_balance": "0",
+            "currency_code": "USD",
+            "discount": "0",
+            "earnings": "1090",
+            "exchange_rate": "1",
+            "fee": "110",
+            "fee_rate": "0.05",
+            "grand_total": "1200",
+            "grand_total_tax": "0",
+            "subtotal": "1200",
+            "tax": "0",
+            "total": "1200"
+          },
+          "tax_rates_used": [
+            {
+              "tax_rate": "0",
+              "totals": {
+                "discount": "0",
+                "subtotal": "1200",
+                "tax": "0",
+                "total": "1200"
+              }
+            }
+          ],
+          "totals": {
+            "balance": "0",
+            "credit": "0",
+            "credit_to_balance": "0",
+            "currency_code": "USD",
+            "discount": "0",
+            "earnings": "1090",
+            "fee": "110",
+            "grand_total": "1200",
+            "grand_total_tax": "0",
+            "subtotal": "1200",
+            "tax": "0",
+            "total": "1200"
+          }
+        },
+        "discount_id": null,
+        "id": "txn_014msqmdfjx45mt8nz9b12pbaw",
+        "invoice_id": "inv_0140swgtgytnrc3zw8dgf65xbk",
+        "invoice_number": "155046-10009",
+        "items": [
+          {
+            "price": {
+              "billing_cycle": {
+                "frequency": 1,
+                "interval": "month"
+              },
+              "created_at": "2026-11-25T10:22:48.332Z",
+              "custom_data": {
+                "zoetale_code": "starter",
+                "zoetale_id": "928fa4cf-c533-44a2-9f5a-d2c7b47f0b29",
+                "zoetale_kind": "plan_price"
+              },
+              "description": "Zoetale plan starter month (928fa4cf-c533-44a2-9f5a-d2c7b47f0b29)",
+              "id": "pri_014hswvk7sdm8y0x0pyekp87ec",
+              "name": "Monthly",
+              "product_id": "pro_01knty7tdxbjjqj08ve0126aja",
+              "quantity": {
+                "maximum": 1,
+                "minimum": 1
+              },
+              "status": "active",
+              "tax_mode": "location",
+              "trial_period": null,
+              "type": "standard",
+              "unit_price": {
+                "amount": "1200",
+                "currency_code": "USD"
+              },
+              "unit_price_overrides": [],
+              "updated_at": "2026-11-25T10:22:48.332Z"
+            },
+            "proration": null,
+            "quantity": 1
+          }
+        ],
+        "origin": "subscription_recurring",
+        "payments": [
+          {
+            "amount": "1200",
+            "captured_at": "2026-11-25T11:50:53.101543Z",
+            "created_at": "2026-11-25T11:50:51.021894Z",
+            "error_code": null,
+            "method_details": {
+              "card": {
+                "cardholder_name": "Test Buyer",
+                "expiry_month": 12,
+                "expiry_year": 2030,
+                "last4": "4242",
+                "type": "visa"
+              },
+              "paypal": null,
+              "south_korea_local_card": null,
+              "type": "card"
+            },
+            "payment_attempt_id": "6b8b0d34-6087-4f67-b646-8a4d959ea253",
+            "payment_method_id": "paymtd_01m898pnd9p7pqt32we694p4c2",
+            "status": "captured",
+            "stored_payment_method_id": "ad8b82cb-e7fe-4e19-8802-5c56365bc224"
+          },
+          {
+            "amount": "1200",
+            "captured_at": null,
+            "created_at": "2026-11-25T11:41:02.355456Z",
+            "error_code": "authentication_failed",
+            "method_details": {
+              "card": {
+                "cardholder_name": "Test Buyer",
+                "expiry_month": 12,
+                "expiry_year": 2030,
+                "last4": "3184",
+                "type": "visa"
+              },
+              "paypal": null,
+              "south_korea_local_card": null,
+              "type": "card"
+            },
+            "payment_attempt_id": "7949fe7f-d85f-4f24-8b0a-4c0bc781c8b1",
+            "payment_method_id": "paymtd_01m8968q3kedns53hpzx14qtqb",
+            "status": "error",
+            "stored_payment_method_id": "ad66bad8-b32a-42eb-833a-25c183afa77b"
+          }
+        ],
+        "receipt_data": null,
+        "revised_at": null,
+        "status": "completed",
+        "subscription_id": "sub_01s73mmzxn9ezngr7zyb3630kh",
+        "updated_at": "2026-11-25T11:50:54.436968857Z"
+      },
+      "event_id": "evt_01rb157p10xj9v3a5j3dby29d0",
+      "event_type": "transaction.completed",
+      "occurred_at": "2026-11-25T11:50:54.444484+00:00"
+    }
+  ]
+}

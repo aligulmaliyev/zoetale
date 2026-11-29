@@ -1,0 +1,5 @@
+#!/bin/sh
+# M48: the deploy's migration gate (`docker compose run --rm zoetale-api migrate`).
+set -eu
+cd /app
+exec alembic upgrade head

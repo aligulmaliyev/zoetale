@@ -1,0 +1,15 @@
+# Made-up keys in test fixtures (redaction and key-exposure tests), checked by hand.
+# Each entry pins one file, rule, and line, so a new key anywhere is still reported.
+be/tests/fakes/elevenlabs_http.py:generic-api-key:21
+be/tests/accounts.py:gcp-api-key:31
+be/tests/accounts.py:gcp-api-key:32
+be/tests/integration/test_key_exposure.py:generic-api-key:390
+be/tests/integration/test_key_exposure.py:generic-api-key:391
+be/tests/integration/test_key_exposure.py:generic-api-key:810
+be/tests/integration/test_key_exposure.py:gcp-api-key:88
+be/tests/integration/test_billing.py:generic-api-key:88
+be/tests/integration/test_billing.py:generic-api-key:429
+be/tests/integration/test_paddle_sandbox.py:generic-api-key:61
+be/tests/unit/test_envelope.py:gcp-api-key:19
+be/tests/unit/test_object_storage.py:generic-api-key:65
+be/tests/unit/test_paddle_billing.py:generic-api-key:33
